@@ -55,3 +55,6 @@ UCI Heart Disease (four sites), Kaggle Stroke Prediction, UCI Diabetes 130-US Ho
 - `ANALYSIS_PLAN.md` was written before the final analysis. Its content is unchanged except that the target-venue line was removed and the manuscript folder was renamed. The signal cap in the parity gate was added later and is not in that plan.
 - The benchmark code and `results_v2/` were first released by Wasihun Ageru Feleke at https://github.com/er-wasihunageru/clinical-tabular-fl-benchmark and archived at https://doi.org/10.5281/zenodo.25192276. The `parity_gate/` folder is new.
 - Google Gemini and Anthropic Claude were used to help write the code.
+
+## License
+MIT, see `LICENSE`. The datasets are not covered and keep their own terms.
