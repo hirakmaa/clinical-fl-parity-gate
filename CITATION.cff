@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the paper if you use this code."
+title: "Code and results for: Does Federated Learning Really Match Centralized Training? A Parity Test for Clinical Tabular Data"
+type: software
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/hirakmaa/clinical-fl-parity-gate"
+abstract: "The parity gate, a test that labels a federated-versus-centralized comparison as parity, gap, unresolved or invalid, with the simulated studies and the leakage-controlled benchmark of nine federated methods on seven public clinical cohorts used in the paper."
+keywords:
+  - federated learning
+  - equivalence testing
+  - clinical prediction models
+  - data leakage
+  - reproducibility
+authors:
+  - {family-names: Feleke, given-names: "Wasihun Ageru", affiliation: "Marwadi University", orcid: "https://orcid.org/0009-0005-7525-2805"}
+  - {family-names: Haile, given-names: "Yeabsira Dereje", affiliation: "Marwadi University"}
+  - {family-names: Bloch, given-names: Tarannum, affiliation: "Marwadi University", orcid: "https://orcid.org/0000-0001-7045-5754"}
+  - {family-names: Mazumdar, given-names: Hirak, affiliation: "Marwadi University", orcid: "https://orcid.org/0000-0001-6469-1515"}
+  - {family-names: Singh, given-names: "Sunil Kumar", affiliation: "Manipal Institute of Technology Bengaluru, Manipal Academy of Higher Education", orcid: "https://orcid.org/0000-0001-5262-6636"}
